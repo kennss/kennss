@@ -18,6 +18,11 @@ and honest about what it can (and can't) measure.
   monitor (native SwiftUI) with first-class **ANE / Media Engine / memory-bandwidth** tracking
   and a local-LLM "AI Workload" cockpit. Signed & notarized. · [site](https://siliconscope.calidalab.ai)
   <br />[![stars](https://img.shields.io/github/stars/kennss/SiliconScope?style=flat&logo=github&label=stars&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope) [![downloads](https://img.shields.io/github/downloads/kennss/SiliconScope/total?style=flat&logo=github&label=downloads&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope/releases)
+- **[SpectaShell](https://www.calidalab.ai/spectashell/)** — a terminal for Mac, iPad and iPhone,
+  built for watching coding agents from anywhere: SSH to any server, and a small **keeper** that keeps
+  shells alive through dropped connections, sleep and app restarts. Notifications when an agent needs
+  you. The keeper and terminal engine are open source (Apache 2.0) ·
+  [spectashell-keeper](https://github.com/kennss/spectashell-keeper)
 - **[SpectArk](https://github.com/kennss/SpectArk)** — versioned incremental backup for macOS:
   back up only what's *precious* (your source), not the whole system. APFS snapshots, in-app
   restore, scheduled/realtime, NAS.
