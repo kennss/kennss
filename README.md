@@ -3,7 +3,7 @@
 [![Website](https://img.shields.io/badge/Website-www.calidalab.ai-f5b301?style=for-the-badge&labelColor=0A0A0A&logo=safari&logoColor=f5b301)](https://www.calidalab.ai)
 
 > ### 👉 New here? Start with **[SiliconScope](https://siliconscope.calidalab.ai)** — free &amp; sudoless.
-> [![stars](https://img.shields.io/github/stars/kennss/SiliconScope?style=flat&logo=github&label=stars&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope) &nbsp; [![downloads](https://img.shields.io/github/downloads/kennss/SiliconScope/total?style=flat&logo=github&label=downloads&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope/releases) &nbsp;·&nbsp; localized in **6 languages** &nbsp;·&nbsp; featured by *applech2* (JP) · *ifun.de* (DE) · *GitHubDaily* (CN)
+> [![stars](https://img.shields.io/github/stars/kennss/SiliconScope?style=flat&logo=github&label=stars&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope) &nbsp; [![downloads](https://img.shields.io/github/downloads/kennss/SiliconScope/total?style=flat&logo=github&label=downloads&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope/releases) &nbsp;·&nbsp; localized in **6 languages** &nbsp;·&nbsp; featured by *OWC Rocket Yard* (US) · *applech2* (JP) · *ifun.de* (DE) · *MacMagazine* (BR) · *GitHubDaily* (CN)
 
 Architect and builder of **privacy-first, on-device software** — Apple-Silicon-native tools,
 end-to-end-encrypted messaging, and document tooling. Founder of **[Calida Lab](https://calidalab.ai)**.
@@ -34,8 +34,9 @@ and honest about what it can (and can't) measure.
   on the rhwp engine. [Free on the App Store](https://apps.apple.com/app/id6773033442).
 
 **Privacy & sovereign systems**
-- **[SnowChat](https://github.com/kennss/SnowChat-Client)** — a sovereign community stack on
-  Solana: E2EE messenger (Signal protocol), on-chain marketplace, community fund. *(+ **SnowClaw**,
+- **[SnowChat](https://github.com/kennss/SnowChat-Client)** — an end-to-end encrypted messenger that needs no
+  phone number or email and can run on your own server: Signal-protocol chats, encrypted groups and
+  voice calls. *(+ **SnowClaw**,
   an E2EE on-device AI agent.)*
 - **[dart-signal-protocol](https://github.com/kennss/dart-signal-protocol)** — a pure-Dart
   implementation of the Signal Protocol, with zero native dependencies.
