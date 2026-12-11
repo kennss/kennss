@@ -1,22 +1,24 @@
-### Hi, I'm Kennt 👋
+### Hi, I'm Kennt
 
 [![Website](https://img.shields.io/badge/Website-www.calidalab.ai-f5b301?style=for-the-badge&labelColor=0A0A0A&logo=safari&logoColor=f5b301)](https://www.calidalab.ai)
 
 ---
 
-## 🐚 SpectaShell — walk away. It keeps watching.
-
 <a href="https://www.calidalab.ai/spectashell/">
-  <img src="https://www.calidalab.ai/assets/spectashell/desk.jpg" alt="SpectaShell on Mac, iPad and iPhone: Claude Code and Codex side by side, a training run on a server, the same pane on every device" width="100%"/>
+  <img src="./assets/spectashell-card.svg" alt="SpectaShell, free beta for Mac, iPad and iPhone: walk away, it keeps watching. Three devices on the same pane, plain SSH on port 22, no account, keys behind Face ID" width="100%"/>
 </a>
 
 **The terminal for AI agents and the SSH client, in one app — Mac, iPad, iPhone.**
 Your shells keep running on their machine. When an agent needs you, your phone rings.
 
-- 🔔 **Claude asks, you answer from the couch** — lock screen → the very pane that's asking → done.
-- 🔁 **Never drops** — Wi-Fi, sleep, quitting the app: the shell keeps running.
-- 📱 **Pick up anywhere** — start on the Mac, carry on from the iPad or iPhone. Same pane, same scrollback.
-- 🔐 **Plain SSH, no account** — port 22, no root, keys in the Secure Enclave. The keeper is [open source](https://github.com/kennss/spectashell-keeper).
+<a href="https://www.calidalab.ai/spectashell/">
+  <img src="https://www.calidalab.ai/assets/spectashell/desk.jpg" alt="SpectaShell on Mac, iPad and iPhone: Claude Code and Codex side by side, a training run on a server, the same pane on every device" width="100%"/>
+</a>
+
+- **Claude asks, you answer from the couch** — lock screen → the very pane that's asking → done.
+- **Never drops** — Wi-Fi, sleep, quitting the app: the shell keeps running.
+- **Pick up anywhere** — start on the Mac, carry on from the iPad or iPhone. Same pane, same scrollback.
+- **Plain SSH, no account** — port 22, no root, keys in the Secure Enclave. The keeper is [open source](https://github.com/kennss/spectashell-keeper).
 
 <p align="center">
   <a href="https://www.calidalab.ai/spectashell/download/SpectaShell.dmg"><img src="https://img.shields.io/badge/Mac_Beta-Download-f5b301?style=for-the-badge&logo=apple&logoColor=f5b301&labelColor=0A0A0A" alt="Download the Mac beta"/></a>
@@ -26,7 +28,7 @@ Your shells keep running on their machine. When an agent needs you, your phone r
 
 ---
 
-> ### 👉 New here? Start with **[SiliconScope](https://siliconscope.calidalab.ai)** — free &amp; sudoless.
+> ### New here? Start with **[SiliconScope](https://siliconscope.calidalab.ai)** — free &amp; sudoless.
 > [![stars](https://img.shields.io/github/stars/kennss/SiliconScope?style=flat&logo=github&label=stars&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope) &nbsp; [![downloads](https://img.shields.io/github/downloads/kennss/SiliconScope/total?style=flat&logo=github&label=downloads&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope/releases) &nbsp;·&nbsp; localized in **6 languages** &nbsp;·&nbsp; featured by *OWC Rocket Yard* (US) · *applech2* (JP) · *ifun.de* (DE) · *MacMagazine* (BR) · *GitHubDaily* (CN)
 
 Architect and builder of **privacy-first, on-device software** — Apple-Silicon-native tools,
@@ -35,7 +37,7 @@ end-to-end-encrypted messaging, and document tooling. Founder of **[Calida Lab](
 I build software that runs on *your* device, under *your* control — local-first, sudoless,
 and honest about what it can (and can't) measure.
 
-#### 🛠 Building
+#### Building
 
 **Apple Silicon & on-device**
 - **[SiliconScope](https://github.com/kennss/SiliconScope)** — a sudoless Apple-Silicon system
@@ -62,11 +64,11 @@ and honest about what it can (and can't) measure.
 - **[dart-signal-protocol](https://github.com/kennss/dart-signal-protocol)** — a pure-Dart
   implementation of the Signal Protocol, with zero native dependencies.
 
-#### 🧭 Focus
+#### Focus
 
 On-device AI · Apple Silicon · end-to-end encryption · document tooling · local-first, sovereign systems.
 
-#### 📈 Activity
+#### Activity
 
 <div align="center">
   <img height="160" alt="GitHub stats" src="https://github-readme-stats-three-gamma-58.vercel.app/api?username=kennss&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0A0A0A&title_color=F5B301&icon_color=F5B301&text_color=ECECEC&rank_icon=github" />
