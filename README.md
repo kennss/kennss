@@ -9,7 +9,7 @@
 </a>
 
 **The terminal for AI agents and the SSH client, in one app — Mac, iPad, iPhone.**
-Your shells keep running on their machine. When an agent needs you, your phone rings.
+Your shells keep running on their machine. When an agent needs you, your lock screen says so.
 
 <p align="center">
   <img src="./assets/spectashell-mac.jpg" alt="SpectaShell on the Mac: Claude Code, Codex and a dev server side by side" height="210"/>
@@ -22,6 +22,7 @@ Your shells keep running on their machine. When an agent needs you, your phone r
 - **Never drops** — Wi-Fi, sleep, quitting the app: the shell keeps running.
 - **Pick up anywhere** — start on the Mac, carry on from the iPad or iPhone. Same pane, same scrollback.
 - **Plain SSH, no account** — port 22, no root, keys in the Secure Enclave. The keeper is [open source](https://github.com/kennss/spectashell-keeper).
+- **Also a full SSH client** — two-pane SFTP, port forwarding, jump hosts, snippets and triggers; imports `~/.ssh/config`, DigitalOcean and AWS.
 
 <p align="center">
   <a href="https://www.calidalab.ai/spectashell/download/SpectaShell.dmg"><img src="https://img.shields.io/badge/Mac_Beta-Download-f5b301?style=for-the-badge&logo=apple&logoColor=f5b301&labelColor=0A0A0A" alt="Download the Mac beta"/></a>
