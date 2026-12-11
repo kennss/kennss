@@ -11,9 +11,12 @@
 **The terminal for AI agents and the SSH client, in one app — Mac, iPad, iPhone.**
 Your shells keep running on their machine. When an agent needs you, your phone rings.
 
-<a href="https://www.calidalab.ai/spectashell/">
-  <img src="https://www.calidalab.ai/assets/spectashell/desk.jpg" alt="SpectaShell on Mac, iPad and iPhone: Claude Code and Codex side by side, a training run on a server, the same pane on every device" width="100%"/>
-</a>
+<p align="center">
+  <img src="./assets/spectashell-mac.jpg" alt="SpectaShell on the Mac: Claude Code, Codex and a dev server side by side" height="210"/>
+  <img src="./assets/spectashell-ipad.jpg" alt="SpectaShell on the iPad: a training run followed live" height="210"/>
+  <img src="./assets/spectashell-iphone.jpg" alt="SpectaShell on the iPhone: answering Claude Code's permission prompt" height="210"/>
+  <br/><sub><b>Mac</b> — agents side by side &nbsp;·&nbsp; <b>iPad</b> — follow the run &nbsp;·&nbsp; <b>iPhone</b> — answer the prompt</sub>
+</p>
 
 - **Claude asks, you answer from the couch** — lock screen → the very pane that's asking → done.
 - **Never drops** — Wi-Fi, sleep, quitting the app: the shell keeps running.
