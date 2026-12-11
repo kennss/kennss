@@ -2,6 +2,30 @@
 
 [![Website](https://img.shields.io/badge/Website-www.calidalab.ai-f5b301?style=for-the-badge&labelColor=0A0A0A&logo=safari&logoColor=f5b301)](https://www.calidalab.ai)
 
+---
+
+## 🐚 SpectaShell — walk away. It keeps watching.
+
+<a href="https://www.calidalab.ai/spectashell/">
+  <img src="https://www.calidalab.ai/assets/spectashell/desk.jpg" alt="SpectaShell on Mac, iPad and iPhone: Claude Code and Codex side by side, a training run on a server, the same pane on every device" width="100%"/>
+</a>
+
+**The terminal for AI agents and the SSH client, in one app — Mac, iPad, iPhone.**
+Your shells keep running on their machine. When an agent needs you, your phone rings.
+
+- 🔔 **Claude asks, you answer from the couch** — lock screen → the very pane that's asking → done.
+- 🔁 **Never drops** — Wi-Fi, sleep, quitting the app: the shell keeps running.
+- 📱 **Pick up anywhere** — start on the Mac, carry on from the iPad or iPhone. Same pane, same scrollback.
+- 🔐 **Plain SSH, no account** — port 22, no root, keys in the Secure Enclave. The keeper is [open source](https://github.com/kennss/spectashell-keeper).
+
+<p align="center">
+  <a href="https://www.calidalab.ai/spectashell/download/SpectaShell.dmg"><img src="https://img.shields.io/badge/Mac_Beta-Download-f5b301?style=for-the-badge&logo=apple&logoColor=f5b301&labelColor=0A0A0A" alt="Download the Mac beta"/></a>
+  <a href="https://testflight.apple.com/join/wMgwwcKb"><img src="https://img.shields.io/badge/iPad_%26_iPhone-TestFlight-f5b301?style=for-the-badge&logo=appstore&logoColor=f5b301&labelColor=0A0A0A" alt="Join the iPad and iPhone beta on TestFlight"/></a>
+  <br/><sub>Free beta · macOS 15, iPadOS 18, iOS 18 or later</sub>
+</p>
+
+---
+
 > ### 👉 New here? Start with **[SiliconScope](https://siliconscope.calidalab.ai)** — free &amp; sudoless.
 > [![stars](https://img.shields.io/github/stars/kennss/SiliconScope?style=flat&logo=github&label=stars&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope) &nbsp; [![downloads](https://img.shields.io/github/downloads/kennss/SiliconScope/total?style=flat&logo=github&label=downloads&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope/releases) &nbsp;·&nbsp; localized in **6 languages** &nbsp;·&nbsp; featured by *OWC Rocket Yard* (US) · *applech2* (JP) · *ifun.de* (DE) · *MacMagazine* (BR) · *GitHubDaily* (CN)
 
@@ -18,10 +42,7 @@ and honest about what it can (and can't) measure.
   monitor (native SwiftUI) with first-class **ANE / Media Engine / memory-bandwidth** tracking
   and a local-LLM "AI Workload" cockpit. Signed & notarized. · [site](https://siliconscope.calidalab.ai)
   <br />[![stars](https://img.shields.io/github/stars/kennss/SiliconScope?style=flat&logo=github&label=stars&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope) [![downloads](https://img.shields.io/github/downloads/kennss/SiliconScope/total?style=flat&logo=github&label=downloads&color=f5b301&labelColor=0A0A0A)](https://github.com/kennss/SiliconScope/releases)
-- **[SpectaShell](https://www.calidalab.ai/spectashell/)** — a terminal for Mac, iPad and iPhone,
-  built for watching coding agents from anywhere: SSH to any server, and a small **keeper** that keeps
-  shells alive through dropped connections, sleep and app restarts. Notifications when an agent needs
-  you. The keeper and terminal engine are open source (Apache 2.0) ·
+- **[SpectaShell](https://www.calidalab.ai/spectashell/)** — the terminal for AI agents, above ↑ ·
   [spectashell-keeper](https://github.com/kennss/spectashell-keeper)
 - **[SpectArk](https://github.com/kennss/SpectArk)** — versioned incremental backup for macOS:
   back up only what's *precious* (your source), not the whole system. APFS snapshots, in-app
