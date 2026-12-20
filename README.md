@@ -68,6 +68,24 @@ and honest about what it can (and can't) measure.
 - **[dart-signal-protocol](https://github.com/kennss/dart-signal-protocol)** — a pure-Dart
   implementation of the Signal Protocol, with zero native dependencies.
 
+**Fixing what SnowChat stands on**
+
+SnowChat's end-to-end encryption and its calls are built on open-source libraries.
+When I found a defect in one, I fixed it upstream rather than patching around it.
+
+- **[pinenacl-dart](https://github.com/ilap/pinenacl-dart)** (pure-Dart NaCl) — found and fixed a
+  long-standing bug in `crypto_sign`: `_modL` overflowed its `Int32List` for large secret scalars and
+  produced Ed25519 signatures that failed verification
+  ([#24](https://github.com/ilap/pinenacl-dart/issues/24),
+  [#25](https://github.com/ilap/pinenacl-dart/pull/25)). A follow-up removed secret-dependent
+  division and boxing from the limb carries and the Salsa20 state
+  ([#26](https://github.com/ilap/pinenacl-dart/pull/26)). Both merged; #25 came with regression tests
+  that fail before the fix.
+- **[flutter_callkit_incoming](https://github.com/hiennguyen92/flutter_callkit_incoming)** —
+  implemented Android's self-managed Telecom `ConnectionService`, which until then was an 8-line stub,
+  so incoming calls go through the system telephony path instead of a plain full-screen Activity
+  ([#809](https://github.com/hiennguyen92/flutter_callkit_incoming/pull/809), merged).
+
 #### Focus
 
 On-device AI · Apple Silicon · end-to-end encryption · document tooling · local-first, sovereign systems.
